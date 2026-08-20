@@ -4,3 +4,7 @@ log/
 __pycache__/
 *.pyc
 *.egg-info/
+.DS_Store
+CLAUDE.md
+HANDOFF_STATE.md
+CODE_WALKTHROUGH.md

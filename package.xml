@@ -7,12 +7,17 @@
   <maintainer email="teamrobontu@gmail.com">Team Robo</maintainer>
   <license>Apache-2.0</license>
 
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <depend>rclcpp</depend>
   <depend>rclpy</depend>
+  <depend>ament_index_cpp</depend>
   <depend>sensor_msgs</depend>
   <depend>vision_msgs</depend>
   <depend>std_srvs</depend>
   <depend>cv_bridge</depend>
-  <exec_depend>python3-ultralytics</exec_depend>
+  <depend>libopencv-dev</depend>
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>rviz2</exec_depend>
@@ -23,6 +28,6 @@
   <test_depend>python3-pytest</test_depend>
 
   <export>
-    <build_type>ament_python</build_type>
+    <build_type>ament_cmake</build_type>
   </export>
 </package>
